@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our People</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hamburger Menu Button -->
+    <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <button class="home-btn" id="homeBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Home</span>
+        </button>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Team Members</h2>
+        </div>
+        <div class="sidebar-content">
+            <button class="sidebar-btn active" data-person="0">
+                <img src="images/Yousuf-images.jpg" alt="Yousuf Hasan">
+                <span class="member-name">Yousuf Hasan</span>
+            </button>
+            <button class="sidebar-btn" data-person="1">
+                <img src="images/rain.jpg" alt="Shoibe Arafat">
+                <span class="member-name">Shoibe Arafat</span>
+            </button>
+            <button class="sidebar-btn" data-person="2">
+                <img src="images/tabib.jpg" alt="Md Tahasin Alam Tabib">
+                <span class="member-name">Md Tahasin Alam Tabib</span>
+            </button>
+            <button class="sidebar-btn" data-person="3">
+                <img src="images/shimul.jpg" alt="Gazi Raisul Islam Shimul">
+                <span class="member-name">Gazi Raisul Islam Shimul</span>
+            </button>
+            <button class="sidebar-btn" data-person="4">
+                <img src="images/matbor.jpg" alt="Md Shahid Madbor">
+                <span class="member-name">Md Shahid Madbor</span>
+            </button>
+            <button class="sidebar-btn" data-person="5">
+                <img src="images/pranto.jpg" alt="Mahathir Islam Pranto">
+                <span class="member-name">Mahathir Islam Pranto</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content" id="mainContent">
+        <!-- Full Page Member View -->
+        <div class="member-full-page" id="memberFullPage" style="display: none;">
+            <div class="member-hero">
+                <div class="member-hero-image">
+                    <img id="heroImg" src="images/Yousuf-images.jpg" alt="Member">
+                    <div class="hero-circle-bg"></div>
+                </div>
+                <div class="member-hero-info">
+                    <p class="hero-role" id="heroRole">MERN Stack Developer</p>
+                    <h1 class="hero-name" id="heroName">Yousuf Hasan</h1>
+                    <a href="#" class="hero-email" id="heroEmail">hyousuf266@gmail.com</a>
+                </div>
+            </div>
+            
+            <div class="member-content">
+                <!-- Stats Section -->
+                <div class="stats-section" id="statsSection" style="display: none;">
+                    <div class="stat-card">
+                        <h3 id="statMentor">250+</h3>
+                        <p>Mentor Sessions</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="statBootcamps">65+</h3>
+                        <p>Bootcamps</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 id="statFeedback">18k</h3>
+                        <p>Feedback Bits</p>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div class="content-section">
+                    <h2>About</h2>
+                    <p id="heroDescription">I'm Yousuf, MERN Stack Developer | Python & Deep Learning Enthusiast | Experienced Team Leader | Passionate About Scalable Web Solutionss.</p>
+                </div>
+
+                <!-- Skills Section -->
+                <div class="content-section skills-section">
+                    <h2>Skills</h2>
+                    <div class="skills-grid">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">AI / Machine Learning</span>
+                        <span class="skill-tag">Deep Learning</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Git</span>
+                    </div>
+                </div>
+
+                <!-- Projects Section -->
+                <div class="content-section projects-section" id="projectsSection" style="display: none;">
+                    <h2>Selected Projects</h2>
+                    <div class="projects-grid"></div>
+                </div>
+
+                <!-- Testimonials Section -->
+                <div class="content-section testimonials-section" id="testimonialsSection" style="display: none;">
+                    <h2>Testimonials</h2>
+                    <div class="testimonials-grid"></div>
+                </div>
+
+                <!-- Education Section -->
+                <div class="content-section education-section" id="educationSection" style="display: none;">
+                    <h2>Education</h2>
+                    <div class="education-content">
+                        <h3 id="eduDegree"></h3>
+                        <p id="eduUniversity"></p>
+                        <p id="eduGraduation"></p>
+                    </div>
+                </div>
+
+                <!-- Personal Info Section -->
+                <div class="content-section personal-info-section" id="personalInfoSection" style="display: none;">
+                    <h2>Personal Information</h2>
+                    <div class="personal-info-grid">
+                        <div class="info-item">
+                            <strong>Phone:</strong>
+                            <span id="memberPhone"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Address:</strong>
+                            <span id="memberAddress"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Info Section -->
+                <div class="content-section student-info-section" id="studentInfoSection" style="display: none;">
+                    <h2>Student Information</h2>
+                    <div class="personal-info-grid">
+                        <div class="info-item">
+                            <strong>Student ID:</strong>
+                            <span id="studentId"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Section:</strong>
+                            <span id="studentSection"></span>
+                        </div>
+                        <div class="info-item">
+                            <strong>Course:</strong>
+                            <span id="studentCourse"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects & Interests Section -->
+                <div class="content-section projects-interests-section" id="projectsInterestsSection" style="display: none;">
+                    <h2>Projects & Interests</h2>
+                    <p id="projectsInterestsText"></p>
+                </div>
+
+                <!-- Contact Section -->
+                <div class="content-section contact-section">
+                    <h2>Contact</h2>
+                    <p id="contactText">If you'd like to work together or have any questions, send an email to <a href="mailto:hyousuf266@gmail.com" id="contactEmail">hyousuf266@gmail.com</a></p>
+                    <div class="social-links" id="socialLinks">
+                        <a href="https://www.facebook.com/yousuf.hasan.14268/likes" target="_blank" class="social-link">Facebook</a>
+                        <a href="https://www.linkedin.com/in/md-yousuf-3a302b238" target="_blank" class="social-link">LinkedIn</a>
+                        <a href="https://github.com/yousufhasany" target="_blank" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overview Section (Shown by default) -->
+        <div class="overview-section" id="overviewSection">
+            <div class="container">
+                <header>
+                    <p class="subtitle">WE ARE FEW</p>
+                    <h1>Our People</h1>
+                </header>
+
+        <div class="team-grid">
+            <!-- Row 1 -->
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/Yousuf-images.jpg" alt="Yousuf Hasan">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">MERN Stack Developer</p>
+                <h3 class="name">Yousuf Hasan</h3>
+                <a href="mailto:hyousuf266@gmail.com" class="email">hyousuf266@gmail.com</a>
+            </div>
+
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/rain.jpg" alt="Shoibe Arafat">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">Student | Web Enthusiast | Tech Learner</p>
+                <h3 class="name">Shoibe Arafat</h3>
+                <a href="mailto:shoibearafat@gmail.com" class="email">shoibearafat@gmail.com</a>
+            </div>
+
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/tabib.jpg" alt="Md Tahasin Alam Tabib">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">Student</p>
+                <h3 class="name">Md Tahasin Alam Tabib</h3>
+                <a href="mailto:2230251@iub.edu.bd" class="email">2230251@iub.edu.bd</a>
+            </div>
+
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/shimul.jpg" alt="Gazi Raisul Islam Shimul">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">Student | Passionate Learner</p>
+                <h3 class="name">Gazi Raisul Islam Shimul</h3>
+                <a href="mailto:shimul4475@gmail.com" class="email">shimul4475@gmail.com</a>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/matbor.jpg" alt="Md Shahid Madbor">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">Student</p>
+                <h3 class="name">Md Shahid Madbor</h3>
+                <a href="mailto:2210498@iub.edu.bd" class="email">2210498@iub.edu.bd</a>
+            </div>
+
+            <div class="team-member">
+                <div class="profile-image">
+                    <img src="images/pranto.jpg" alt="Mahathir Islam Pranto">
+                    <div class="circle-bg"></div>
+                </div>
+                <p class="role">Frontend Developer</p>
+                <h3 class="name">Mahathir Islam Pranto</h3>
+                <a href="mailto:2130537@iub.edu.bd" class="email">2130537@iub.edu.bd</a>
+            </div>
+        </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sidebar toggle functionality
+        const menuToggle = document.getElementById('menuToggle');
+        const sidebar = document.getElementById('sidebar');
+        let sidebarOpen = false;
+
+        menuToggle.addEventListener('click', () => {
+            sidebarOpen = !sidebarOpen;
+            sidebar.classList.toggle('open', sidebarOpen);
+            menuToggle.classList.toggle('active', sidebarOpen);
+        });
+
+        // Home button functionality
+        const homeBtn = document.getElementById('homeBtn');
+        homeBtn.addEventListener('click', () => {
+            document.getElementById('memberFullPage').style.display = 'none';
+            document.getElementById('overviewSection').style.display = 'block';
+            
+            // Close sidebar if open
+            sidebar.classList.remove('open');
+            menuToggle.classList.remove('active');
+            sidebarOpen = false;
+        });
+
+        // Team member data
+        const teamMembers = [
+            {
+                name: "Yousuf Hasan",
+                role: "MERN Stack Developer",
+                email: "hyousuf266@gmail.com",
+                image: "images/Yousuf-images.jpg",
+                description: "I'm Yousuf, MERN Stack Developer | Python & Deep Learning Enthusiast | Experienced Team Leader | Passionate About Scalable Web Solutionss.",
+                about2: "Recently, I developed a deep learning proof-of-concept for lung cancer detection using medical image processing. The project involved preprocessing CT scan images, training convolutional neural networks, and evaluating models using clinically-relevant metrics. It strengthened my skills in Python, image pipelines, model validation, and working with sensitive datasets while following privacy and ethical best practices.",
+                skills: ["HTML5", "Tailwind CSS", "Responsive Design", "JavaScript", "Python", "Java", "C", "C++", "React", "AI / Machine Learning", "Deep Learning", "PyTorch", "TensorFlow", "Git"],
+                projects: [
+                    {
+                        title: "E-commerce Store",
+                        description: "An interactive e-commerce demo that consumes a product API to render listings, product details, and a client-side shopping cart. Features include product search, category filters, responsive layout and an intuitive checkout flow deployed to GitHub Pages.",
+                        link: "https://yousufhasany.github.io/Flowers-Responsive-website/#"
+                    },
+                    {
+                        title: "Ticket Counter System",
+                        description: "A web-based ticket counter system that handles live ticket reservations, seat selection, and ticket issuance. Features include real-time availability, an admin dashboard for managing events and counters, responsive UI, and simple integration with payment gateways or QR-based ticket validation.",
+                        link: "https://tourmaline-sunflower-046f6e.netlify.app/"
+                    },
+                    {
+                        title: "Emergency Service",
+                        description: "A responsive emergency response web app for reporting incidents, dispatching resources, and tracking live status. Includes incident reporting with geolocation, real-time updates, a dispatcher/admin dashboard, and quick contact features for rapid response.",
+                        link: "https://yousufhasany.github.io/emergency-service/"
+                    }
+                ],
+                testimonials: [
+                    {
+                        text: "Yousuf is a real pleasure to work with. He takes ideas and turns them into polished, usable interfaces quickly and thoughtfully.",
+                        author: "Dr. Yusuf Mahabubul, Southeast University (SEU)"
+                    },
+                    {
+                        text: "A clear communicator with confidence to dig into tricky design issues and deliver great results.",
+                        author: "Alvin Engler, CEO"
+                    }
+                ],
+                social: {
+                    facebook: "https://www.facebook.com/yousuf.hasan.14268/likes",
+                    linkedin: "https://www.linkedin.com/in/md-yousuf-3a302b238",
+                    github: "https://github.com/yousufhasany"
+                },
+                stats: {
+                    mentorSessions: "250+",
+                    bootcamps: "65+",
+                    feedbackBits: "18k"
+                }
+            },
+            {
+                name: "Shoibe Arafat",
+                role: "Student | Web Enthusiast | Tech Learner",
+                email: "shoibearafat@gmail.com",
+                phone: "+8801991304558",
+                address: "Uttara-Dhaka, Bangladesh",
+                image: "images/rain.jpg",
+                description: "Hello! I'm Shoibe Arafat, a passionate learner who enjoys exploring technology, and creative problem-solving. I believe in continuous learning and using technology to make life easier and more efficient.",
+                skills: ["HTML, CSS", "Python Basics", "Problem Solving"],
+                education: {
+                    degree: "Bachelor of Science in Computer Science & Engineering",
+                    university: "Independent University, Bangladesh",
+                    graduation: "End of 2026"
+                }
+            },
+            {
+                name: "Md Tahasin Alam Tabib",
+                role: "Student",
+                studentId: "2230251",
+                section: "Section1",
+                course: "MIS455",
+                email: "2230251@iub.edu.bd",
+                phone: "+8801741921909",
+                address: "Bangladesh",
+                image: "images/tabib.jpg",
+                description: "Hello — I'm Md Tahasin Alam Tabib, a student of MIS455. I enjoy learning web development and building small projects. This one-page profile is created using only a single HTML file and a photo placed in the same folder.",
+                skills: ["HTML", "CSS (inline)", "Basic Git", "Problem Solving"],
+                education: {
+                    degree: "Currently pursuing a degree in Computer Science",
+                    university: "Completed secondary education with a focus on science and technology",
+                    graduation: "Ongoing"
+                },
+                projectsInterests: "Worked on small web projects and assignments. Interested in UI basics, responsive design, and creating simple, clear documentation."
+            },
+            {
+                name: "Gazi Raisul Islam Shimul",
+                role: "Student | Passionate Learner",
+                email: "shimul4475@gmail.com",
+                phone: "+8801XXXXXXXXX",
+                image: "images/shimul.jpg",
+                description: "Hello! I'm Gazi Raisul Islam Shimul a passionate learner who enjoys exploring technology, creativity, and continuous self-improvement. I love working on interesting projects and learning new skills along the way.",
+                skills: ["HTML", "CSS", "JavaScript", "Python"],
+                education: {
+                    degree: "Bachelor's in MIS (Ongoing)",
+                    university: "Independent University, Bangladesh",
+                    graduation: "Ongoing",
+                    additional: [
+                        "Higher Secondary Certificate (Science) at Uttara High School & College",
+                        "Secondary School Certificate (Science) at Uttara High School & College"
+                    ]
+                },
+                projects: [
+                    {
+                        title: "Personal Portfolio",
+                        description: "A simple portfolio made using only HTML.",
+                        link: "#"
+                    },
+                    {
+                        title: "To-Do App",
+                        description: "A basic app that helps track daily tasks.",
+                        link: "#"
+                    }
+                ]
+            },
+            {
+                name: "Md Shahid Madbor",
+                role: "Student",
+                studentId: "2210498",
+                section: "Section 01",
+                course: "MIS-455",
+                email: "2210498@iub.edu.bd",
+                phone: "+8801648208133",
+                submissionDate: "20251009",
+                image: "images/shahid.jpg",
+                description: "I am a highly motivated and dedicated student currently focusing on leveraging technology to solve complex business problems. My core areas of interest within MIS-455 include systems analysis and design, and I am excited to contribute actively to class discussions and projects. I aim to apply the knowledge gained in this course to develop effective and scalable information systems.",
+                skills: ["Systems Analysis", "Business Technology", "Information Systems Design", "Problem Solving"]
+            },
+            {
+                name: "Mahathir Islam Pranto",
+                role: "Frontend Developer",
+                email: "2130537@iub.edu.bd",
+                image: "images/pranto.jpg",
+                description: "I'm a frontend developer who enjoys crafting simple, accessible, and responsive user interfaces. I focus on semantic HTML and utility-first CSS to build lightweight, maintainable websites that perform well on mobile and desktop. I love collaborating with teams and mentoring others to build better products. Recently, I developed a deep learning proof-of-concept for lung cancer detection using medical image processing. The project involved preprocessing CT scan images, training convolutional neural networks, and evaluating models using clinically-relevant metrics. It strengthened my skills in Python, image pipelines, model validation, and working with sensitive datasets while following privacy and ethical best practices.",
+                skills: ["HTML5", "Tailwind CSS", "Responsive Design", "JavaScript", "Python", "Java", "C", "C++", "React", "AI / Machine Learning", "Deep Learning", "PyTorch", "TensorFlow", "Git"],
+                education: {
+                    degree: "BSc in Computer Science & Engineering - CSE",
+                    university: "Independent University, Bangladesh",
+                    additionalEducation: "Went to Milestone School and College\nWent to Cambrian School & College - Class of 2012"
+                },
+                personalInfo: {
+                    currentCity: "Dhaka, Bangladesh",
+                    hometown: "Badda"
+                }
+            }
+        ];
+
+        // Get all sidebar buttons
+        const sidebarButtons = document.querySelectorAll('.sidebar-btn');
+        
+        // Add click event to each button
+        sidebarButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                sidebarButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Get person index
+                const personIndex = parseInt(this.getAttribute('data-person'));
+                const person = teamMembers[personIndex];
+                
+                // Update full page member view
+                document.getElementById('heroImg').src = person.image;
+                document.getElementById('heroImg').alt = person.name;
+                document.getElementById('heroRole').textContent = person.role;
+                document.getElementById('heroName').textContent = person.name;
+                document.getElementById('heroEmail').textContent = person.email;
+                document.getElementById('heroEmail').href = 'mailto:' + person.email;
+                document.getElementById('heroDescription').textContent = person.description;
+                
+                // Show/hide stats section
+                const statsSection = document.getElementById('statsSection');
+                if (person.stats) {
+                    statsSection.style.display = 'grid';
+                    document.getElementById('statMentor').textContent = person.stats.mentorSessions;
+                    document.getElementById('statBootcamps').textContent = person.stats.bootcamps;
+                    document.getElementById('statFeedback').textContent = person.stats.feedbackBits;
+                } else {
+                    statsSection.style.display = 'none';
+                }
+                
+                // Update skills section if person has skills
+                const skillsGrid = document.querySelector('.skills-grid');
+                if (person.skills && skillsGrid) {
+                    skillsGrid.innerHTML = person.skills.map(skill => 
+                        `<span class="skill-tag">${skill}</span>`
+                    ).join('');
+                }
+                
+                // Show/hide projects section
+                const projectsSection = document.getElementById('projectsSection');
+                if (person.projects && person.projects.length > 0) {
+                    projectsSection.style.display = 'block';
+                    const projectsGrid = document.querySelector('.projects-grid');
+                    projectsGrid.innerHTML = person.projects.map(project => 
+                        `<div class="project-card">
+                            <h3>${project.title}</h3>
+                            <p>${project.description}</p>
+                            <a href="${project.link}" target="_blank" class="project-link">View Project →</a>
+                        </div>`
+                    ).join('');
+                } else {
+                    projectsSection.style.display = 'none';
+                }
+                
+                // Show/hide testimonials section
+                const testimonialsSection = document.getElementById('testimonialsSection');
+                if (person.testimonials && person.testimonials.length > 0) {
+                    testimonialsSection.style.display = 'block';
+                    const testimonialsGrid = document.querySelector('.testimonials-grid');
+                    testimonialsGrid.innerHTML = person.testimonials.map(testimonial => 
+                        `<div class="testimonial-card">
+                            <p class="testimonial-text">"${testimonial.text}"</p>
+                            <p class="testimonial-author">— ${testimonial.author}</p>
+                        </div>`
+                    ).join('');
+                } else {
+                    testimonialsSection.style.display = 'none';
+                }
+                
+                // Show/hide education section
+                const educationSection = document.getElementById('educationSection');
+                if (person.education) {
+                    educationSection.style.display = 'block';
+                    document.getElementById('eduDegree').textContent = person.education.degree;
+                    document.getElementById('eduUniversity').textContent = person.education.university;
+                    
+                    let graduationText = 'Expected Graduation: ' + person.education.graduation;
+                    if (person.education.additional && person.education.additional.length > 0) {
+                        graduationText += '\n\n' + person.education.additional.join('\n');
+                    }
+                    document.getElementById('eduGraduation').textContent = graduationText;
+                } else {
+                    educationSection.style.display = 'none';
+                }
+                
+                // Show/hide personal info section
+                const personalInfoSection = document.getElementById('personalInfoSection');
+                if (person.phone || person.address) {
+                    personalInfoSection.style.display = 'block';
+                    document.getElementById('memberPhone').textContent = person.phone || 'N/A';
+                    document.getElementById('memberAddress').textContent = person.address || 'N/A';
+                } else {
+                    personalInfoSection.style.display = 'none';
+                }
+                
+                // Show/hide student info section
+                const studentInfoSection = document.getElementById('studentInfoSection');
+                if (person.studentId) {
+                    studentInfoSection.style.display = 'block';
+                    document.getElementById('studentId').textContent = person.studentId;
+                    document.getElementById('studentSection').textContent = person.section || 'N/A';
+                    document.getElementById('studentCourse').textContent = person.course || 'N/A';
+                } else {
+                    studentInfoSection.style.display = 'none';
+                }
+                
+                // Show/hide projects & interests section
+                const projectsInterestsSection = document.getElementById('projectsInterestsSection');
+                if (person.projectsInterests) {
+                    projectsInterestsSection.style.display = 'block';
+                    document.getElementById('projectsInterestsText').textContent = person.projectsInterests;
+                } else {
+                    projectsInterestsSection.style.display = 'none';
+                }
+                
+                // Update contact section
+                const contactEmail = document.getElementById('contactEmail');
+                contactEmail.textContent = person.email;
+                contactEmail.href = 'mailto:' + person.email;
+                
+                // Update social links if person has social
+                const socialLinks = document.getElementById('socialLinks');
+                if (person.social) {
+                    socialLinks.style.display = 'flex';
+                    socialLinks.innerHTML = `
+                        ${person.social.facebook ? `<a href="${person.social.facebook}" target="_blank" class="social-link">Facebook</a>` : ''}
+                        ${person.social.linkedin ? `<a href="${person.social.linkedin}" target="_blank" class="social-link">LinkedIn</a>` : ''}
+                        ${person.social.github ? `<a href="${person.social.github}" target="_blank" class="social-link">GitHub</a>` : ''}
+                    `;
+                } else {
+                    socialLinks.style.display = 'none';
+                }
+                
+                // Show member full page, hide overview
+                document.getElementById('memberFullPage').style.display = 'block';
+                document.getElementById('overviewSection').style.display = 'none';
+                
+                // Close sidebar after selection
+                sidebar.classList.remove('open');
+                menuToggle.classList.remove('active');
+                sidebarOpen = false;
+            });
+        });
+    </script>
+</body>
+</html>
